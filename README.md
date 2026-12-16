@@ -224,3 +224,9 @@ qemu-system-riscv64 \
 ```
 
 
+
+### Kết quả tích hợp từ Intern A
+
+Intern A đã chạy firmware trên QEMU `virt` với CPU `rv64`, một hart, RAM 128 MB và `-bios none`. Ảnh dưới đây ghi lại UART khởi động thành công và các Machine Timer Interrupt phát sinh liên tục:
+
+![Kết quả chạy firmware trên QEMU từ Intern A](docs/images/intern-a-qemu-result.png)
